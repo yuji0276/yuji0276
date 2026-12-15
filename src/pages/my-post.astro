@@ -1,6 +1,6 @@
 ---
-import Layout from "./../layouts/Layout.astro";
-import * as greatPost from "./blog/hello.md";
+import Layout from "@/layouts/Layout.astro";
+import * as greatPost from "@/pages/blog/hello.md";
 const compiled = await greatPost.compiledContent();
 const posts = Object.values(import.meta.glob("./blog/*.md", { eager: true }));
 ---
