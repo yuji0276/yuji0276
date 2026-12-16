@@ -4,7 +4,6 @@ import type { MarkdownLayoutProps } from 'astro';
 
 type Props = MarkdownLayoutProps<{
   title: string;
-  author: string;
   date: string;
 }>;
 
@@ -16,7 +15,7 @@ const { frontmatter, url } = Astro.props;
     <title>{frontmatter.title}</title>
   </head>
   <body>
-    <h1>{frontmatter.title} {frontmatter.author}著</h1>
+    <h1>{frontmatter.title} </h1>
     <slot />
     <p>投稿日: {frontmatter.date}</p>
   </body>
