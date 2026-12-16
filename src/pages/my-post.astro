@@ -1,13 +1,11 @@
 ---
 import Layout from "@/layouts/Layout.astro";
 import * as greatPost from "@/pages/blog/hello.md";
-const compiled = await greatPost.compiledContent();
 const posts = Object.values(import.meta.glob("./blog/*.md", { eager: true }));
 ---
 
 <Layout>
 <p>{greatPost.frontmatter.title}</p>
-<p>執筆者: {greatPost.frontmatter.author}</p>
 
 
 <p>過去の投稿:</p>

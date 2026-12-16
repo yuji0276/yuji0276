@@ -1,9 +1,20 @@
 ---
+const posts = Object.values(import.meta.glob("./blog/*.md", { eager: true }));
 import Layout from '@/layouts/Layout.astro';
 import '@/layouts/Base.css'
 ---
 
 <Layout>
-  <h1>こんにちは</h1>
-  <p>私は大学生です</p>
+  <h1>Yuji's Blog</h1>
+  <p>ZennやQiitaなどに書くほどでもないことを置いておく備忘録です。</p>
+<p>過去の投稿:</p>
+<ul>
+  {
+    posts.map((post: any) => (
+      <li>
+        <a href={post.url}>{post.frontmatter.title}</a>
+      </li>
+    ))
+  }
+</ul>
 </Layout>
