@@ -1,5 +1,5 @@
 ---
-const posts = Object.values(import.meta.glob("./blog/*.md", { eager: true }));
+const posts = Object.values(import.meta.glob("./blog/*.{md,mdx}", { eager: true }));
 import Layout from '@/layouts/Layout.astro';
 import '@/layouts/Base.css'
 ---
