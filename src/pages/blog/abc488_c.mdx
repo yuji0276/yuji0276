@@ -3,11 +3,12 @@ layout: ./../../layouts/BlogPostLayout.astro
 title: "ABC488 C振り返り"
 date: "2026/12/23"
 ---
+import MyImage from '@/components/MyImage.astro'
 
 [ABC488 C](https://atcoder.jp/contests/abc488/tasks/abc488_c)の振り返りです。  
 0と1からなる長さ$N$の文字列$S$に対して「好きな2文字を選んで入れ替える」操作を繰り返し、すべての1を連続させるための最小の操作回数を求める問題です。
 
-<img src="https://yuji0276.dev/blog/abc488_c/%E3%82%B9%E3%82%AF%E3%83%AA%E3%83%BC%E3%83%B3%E3%82%B7%E3%83%A7%E3%83%83%E3%83%88%202026-12-23%2019.14.36.png" alt="ABC488 Cのスクリーンショット" width="50%">
+<MyImage link="https://yuji0276.dev/blog/abc488_c/%E3%82%B9%E3%82%AF%E3%83%AA%E3%83%BC%E3%83%B3%E3%82%B7%E3%83%A7%E3%83%83%E3%83%88%202026-12-23%2019.14.36.png" title="ABC488 C" size={50} />
 
 ## 解答
 ``` go
@@ -58,8 +59,9 @@ func main() {
 
 ```
 ## 解答のメモ
-<img src="https://yuji0276.dev/blog/abc488_c/IMG_3533.JPG" alt="解答の手書きメモ1枚目" width="30%">
-<img src="https://yuji0276.dev/blog/abc488_c/IMG_3535.JPG" alt="解答の手書きメモ2枚目" width="30%">
+<MyImage link="https://yuji0276.dev/blog/abc488_c/IMG_3533.JPG" title="解答の手書きメモ1/2" size={30} />
+<MyImage link="https://yuji0276.dev/blog/abc488_c/IMG_3535.JPG" title="解答の手書きメモ2/2" size={30} />
+
 
 制約のNが$5.0 \times 10^5$だったので$O(N)$で解く必要がありました。  
 このことから常に最小値を満たす何かしらの性質が$S$にあるのではないかと考えました。  
