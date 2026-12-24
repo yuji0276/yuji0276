@@ -1,0 +1,11 @@
+---
+interface Props{
+link: string;
+title: string;
+size?: number;
+}
+const {link, title, size=50} = Astro.props;
+---
+<a href={link} data-lightbox="img-1" data-title={title}>
+  <img src={link} alt={title} width={`${size}%`}>
+</a>
