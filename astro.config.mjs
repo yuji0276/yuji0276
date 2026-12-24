@@ -6,9 +6,12 @@ import remarkMath from 'remark-math';
 import rehypeKatex from 'rehype-katex'
 import { unified } from '@astrojs/markdown-remark';
 
+import expressiveCode from 'astro-expressive-code';
+
 // https://astro.build/config
 export default defineConfig({
   adapter: cloudflare(),
+
   markdown: {
     processor: unified(
       {
@@ -17,8 +20,12 @@ export default defineConfig({
       }
     ),
     shikiConfig:{
-      theme: 'ayu-dark'
+      theme: 'vitesse-dark'
     }
   },
-});
 
+  integrations: [expressiveCode({
+    themes: ['vitesse-dark']
+  }
+  )],
+});
