@@ -1,6 +1,8 @@
 ---
 import './Base.css'
 import 'katex/dist/katex.min.css'
+import 'lightbox2/dist/css/lightbox.min.css'
+
 import type { MarkdownLayoutProps } from 'astro';
 
 type Props = MarkdownLayoutProps<{
@@ -15,6 +17,8 @@ const { frontmatter, url } = Astro.props;
     <meta charset="utf-8">
     <title>{frontmatter.title}</title>
   </head>
+<script src="lightbox2/dist/js/lightbox.js"></script>
+
   <body>
     <h1>{frontmatter.title} </h1>
     <slot />
