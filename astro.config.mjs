@@ -7,6 +7,7 @@ import rehypeKatex from 'rehype-katex'
 import { unified } from '@astrojs/markdown-remark';
 
 import expressiveCode from 'astro-expressive-code';
+import mdx from '@astrojs/mdx';
 
 // https://astro.build/config
 export default defineConfig({
@@ -27,5 +28,5 @@ export default defineConfig({
   integrations: [expressiveCode({
     themes: ['vitesse-dark']
   }
-  )],
+  ), mdx()],
 });
