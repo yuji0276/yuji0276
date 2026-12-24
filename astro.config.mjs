@@ -15,7 +15,10 @@ export default defineConfig({
         remarkPlugins: [remarkMath],
         rehypePlugins: [rehypeKatex],
       }
-    )
+    ),
+    shikiConfig:{
+      theme: 'ayu-dark'
+    }
   },
 });
 
